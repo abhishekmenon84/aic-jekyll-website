@@ -18,17 +18,6 @@
   register_url: "/events/youth/stand-strong/"
   image: "/assets/images/logo.jpeg"
 
-- title: "AIC New  Year's Eve 2027"
-  date: "2026-12-31"
-  time: "07:00 PM"
-  location: "TBD"
-  description: "Let's ring in the New Year with music, food, and fun!"
-  category: "Gala"
-  emoji: "🎉"
-  featured: true
-  register_url: "https://www.zeffy.com/en-CA/ticketing/aic-new-years-eve--2027"
-  image: "/assets/images/upcoming_events/new_year_2027.jpeg"
-    
 
 - title: "Indian Republic Day 26 January"
   date: "2027-01-30"
@@ -40,4 +29,148 @@
   featured: true
   register_url: "TBD"
   image: "/assets/images/upcoming_events/IndianRepublicDay26January.jpeg"
-    
+
+# ── 2027 Recurring Events Plan ────────────────────────────────────────────────
+
+- title: "Understanding Education System in Canada 2027"
+  date: "2027-03-27"
+  time: "TBD"
+  location: "28 Saunders Street, Fredericton, NB"
+  description: "Annual information session to help newcomer parents and students understand the Canadian education system, available supports, and how cultural pride supports student success."
+  category: "Education"
+  emoji: "🎓"
+  featured: false
+  register_url: ""
+  image: ""
+
+- title: "Newcomers Welcome Orientation 2027"
+  date: "2027-04-03"
+  time: "TBD"
+  location: "Fredericton Public Library, NB"
+  description: "Annual welcome orientation for newcomers to Fredericton—connect with community members, learn about local resources, and get settled."
+  category: "Community"
+  emoji: "🤝"
+  featured: false
+  register_url: ""
+  image: ""
+
+- title: "AIC Tax Return Camp 2027"
+  date: "2027-04-10"
+  time: "TBD"
+  location: "28 Saunders Street, Fredericton, NB"
+  description: "Annual community tax clinic helping eligible community members and newcomers with their Canadian income tax returns."
+  category: "Community"
+  emoji: "🧮"
+  featured: false
+  register_url: ""
+  image: ""
+
+- title: "TBD: Movie Marathon 2027"
+  date: "2027-04-17"
+  time: "TBD"
+  location: "Fredericton, NB"
+  description: "Annual Indian cinema marathon featuring a curated lineup of regional and Bollywood films for the community."
+  category: "Cultural"
+  emoji: "🎥"
+  featured: false
+  register_url: ""
+  image: ""
+
+- title: "Classical Indian Dance Workshop 2027"
+  date: "2027-05-08"
+  time: "TBD"
+  location: "Fredericton, NB"
+  description: "Annual hands-on workshop introducing traditional Indian classical dance forms, rhythm, and storytelling."
+  category: "Arts"
+  emoji: "💃"
+  featured: false
+  register_url: ""
+  image: ""
+
+- title: "TBD: Friendly Soccer Tournament 2027"
+  date: "2027-05-29"
+  time: "TBD"
+  location: "Fredericton, NB (TBD)"
+  description: "Annual friendly community soccer tournament bringing players and families together for a day of sport and camaraderie."
+  category: "Sports"
+  emoji: "⚽"
+  featured: false
+  register_url: ""
+  image: ""
+
+- title: "TBD: Friendly Cricket Tournament 2027"
+  date: "2027-06-12"
+  time: "TBD"
+  location: "Fredericton, NB (TBD)"
+  description: "Annual friendly cricket tournament celebrating community spirit and sportsmanship."
+  category: "Sports"
+  emoji: "🏏"
+  featured: false
+  register_url: ""
+  image: ""
+
+- title: "Indo-Canadian Cultural Fair 2027"
+  date: "2027-06-19"
+  time: "TBD"
+  location: "Officers' Square, Fredericton, NB"
+  description: "Annual outdoor cultural fair featuring cultural stalls, food, art, crafts, and live music and dance performances."
+  category: "Community"
+  emoji: "🌏"
+  featured: false
+  register_url: ""
+  image: ""
+
+- title: "International Day of Yoga 2027"
+  date: "2027-06-21"
+  time: "TBD"
+  location: "28 Saunders Street, Fredericton, NB"
+  description: "Annual community celebration of the International Day of Yoga with guided sessions for all ages and skill levels."
+  category: "Community"
+  emoji: "🧘"
+  featured: false
+  register_url: ""
+  image: ""
+
+- title: "Canada Day Indo-Canadian Family Picnic 2027"
+  date: "2027-07-01"
+  time: "TBD"
+  location: "Officers' Square, Fredericton, NB"
+  description: "Annual Canada Day family picnic with food, games, and community fun."
+  category: "Community"
+  emoji: "🍁"
+  featured: false
+  register_url: ""
+  image: ""
+
+- title: "Indian 81st Independence Day Flag Hoisting"
+  date: "2027-08-15"
+  time: "TBD"
+  location: "Legislative Assembly of New Brunswick, Fredericton"
+  description: "Annual Indian Independence Day flag hoisting ceremony and community gathering."
+  category: "Cultural"
+  emoji: "🇮🇳"
+  featured: false
+  register_url: ""
+  image: ""
+
+- title: "AIC Diwali Mela 2027"
+  date: "2027-10-30"
+  time: "TBD"
+  location: "Fredericton, NB (TBD)"
+  description: "Annual grand Diwali Mela celebration with cultural performances, music, festive food, and lights."
+  category: "Gala"
+  emoji: "🪔"
+  featured: false
+  register_url: ""
+  image: ""
+
+- title: "New Year’s Eve Gala 2027 - Welcome 2028"
+  date: "2027-12-31"
+  time: "TBD"
+  location: "Fredericton, NB (TBD)"
+  description: "Annual New Year’s Eve gala with live performances, dinner, DJ, and dancing to ring in 2028."
+  category: "Cultural"
+  emoji: "🎶"
+  featured: false
+  register_url: ""
+  image: ""
